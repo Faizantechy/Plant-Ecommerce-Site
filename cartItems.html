@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+
+<script src="cart.js" defer></script>
+  </head>
+  <body>
+    <div class="cart-container">
+      <div
+        class="navbar w-full px-4 py-4 h-auto md:h-20 bg-white flex flex-col md:flex-row items-center justify-around shadow-2xl shadow-black-500/50"
+      >
+        <div class="logo-part flex items-center gap-2 mb-4 md:mb-0">
+          <i
+            class="ri-shopping-basket-2-fill text-2xl text-[#FF8602] justify-center"
+          ></i>
+          <h2 class="text-xl font-bold">Delicacy</h2>
+        </div>
+        <ul
+          class="links flex flex-wrap justify-center gap-x-4 gap-y-2 md:gap-8 font-semibold text-lg mb-4 md:mb-0"
+        >
+          <li
+            class="px-3 py-1 rounded-full hover:bg-green-500 hover:text-white transition-colors duration-200"
+          >
+            Home
+          </li>
+          <li
+            class="px-3 py-1 rounded-full hover:bg-green-500 hover:text-white transition-colors duration-200"
+          >
+            Categories
+          </li>
+          <li
+            class="px-3 py-1 rounded-full hover:bg-green-500 hover:text-white transition-colors duration-200"
+          >
+            Products
+          </li>
+          <li
+            class="px-3 py-1 rounded-full hover:bg-green-500 hover:text-white transition-colors duration-200"
+          >
+            About
+          </li>
+          <li
+            class="px-3 py-1 rounded-full hover:bg-green-500 hover:text-white transition-colors duration-200"
+          >
+            Customer
+          </li>
+
+          <li
+            class="px-3 py-1 text-2xl font-bold rounded-full hover:scale-[1.1] transition-colors duration-200 hover:rotate-[10deg] duration-75"
+          >
+            <i class="ri-shopping-cart-fill relative">
+              <span
+                class="cart-count absolute top-[-13px] w-[20px] p-1 h-[20px] flex justify-center items-center rounded-full bg-green-600 text-white font-bold right-3 text-xl text-red-400"
+                >1</span
+              >
+            </i>
+          </li>
+        </ul>
+
+        <div
+          class="login-sec flex items-center gap-2 font-semibold justify-center"
+        >
+          <div
+            class="profile w-10 h-10 rounded-full border-2 overflow-hidden flex-shrink-0"
+          >
+            <img
+              src="https://media.istockphoto.com/id/1682296067/photo/happy-studio-portrait-or-professional-man-real-estate-agent-or-asian-businessman-smile-for.jpg?s=612x612&w=0&k=20&c=9zbG2-9fl741fbTWw5fNgcEEe4ll-JegrGlQQ6m54rg="
+              alt="Profile Picture"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <h4 class="hidden sm:block">Faizan E Armaan</h4>
+        </div>
+      </div>
+
+     <div class="Cart">
+  <!-- Cart Page Wrapper -->
+  <section id="cart-page" class="bg-white py-16">
+    <div class="container mx-auto px-4">
+      
+      <!-- Page Title -->
+      <h1 class="text-2xl font-semibold mb-4">Shopping Cart</h1>
+      
+      <div class="flex flex-col md:flex-row gap-4">
+        <!-- Cart Items Container -->
+        <div class="md:w-3/4">
+          <div class="bg-white rounded-lg shadow-md p-6 mb-4">
+            <div class="overflow-x-auto">
+              
+              <!-- Cart Table -->
+              <table class="w-full">
+                <thead>
+                  <tr>
+                    <th class="text-center md:text-left font-semibold">Product</th>
+                    <th class="text-center font-semibold">Price</th>
+                    <th class="text-center font-semibold">Quantity</th>
+                    <th class="text-center md:text-right font-semibold">Total</th>
+                  </tr>
+                </thead>
+                <tbody id="cart-items">
+                  <!-- JavaScript will append cart rows here -->
+                </tbody>
+              </table>
+
+              <!-- Coupon + Action Buttons -->
+              <div class="px-1 flex flex-col lg:flex-row justify-between items-center mt-10">
+                
+                <!-- Coupon Input -->
+                <div class="flex items-center">
+                  <input type="text" placeholder="Coupon code" class="border border-gray-300 rounded-l-full py-2 px-4 focus:outline-none" />
+                  <button class="bg-primary text-white border border-primary hover:bg-transparent hover:text-primary rounded-r-full py-2 px-4">
+                    Apply Coupon
+                  </button>
+                </div>
+
+                <!-- Cart Control Buttons -->
+                <div class="mt-4 lg:mt-0 flex space-x-2">
+                  <button class="bg-primary text-white border border-primary hover:bg-transparent hover:text-primary rounded-full py-2 px-4">
+                    Empty Cart
+                  </button>
+                  <button class="bg-primary text-white border border-primary hover:bg-transparent hover:text-primary rounded-full py-2 px-4">
+                    Update Cart
+                  </button>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Order Summary -->
+        <div class="md:w-1/4">
+          <div class="bg-white rounded-lg shadow-md p-6">
+            <h2 class="text-lg font-semibold mb-4">Summary</h2>
+            <div class="flex justify-between mb-4">
+              <p>Subtotal</p>
+              <p>$19.99</p>
+            </div>
+            <div class="flex justify-between mb-4">
+              <p>Taxes</p>
+              <p>$1.99</p>
+            </div>
+            <div class="flex justify-between mb-4 pb-4 border-b border-gray-line">
+              <p>Shipping</p>
+              <p>$0.00</p>
+            </div>
+            <div class="flex justify-between mb-2">
+              <p class="font-semibold">Total</p>
+              <p class="font-semibold">$21.98</p>
+            </div>
+            <a href="/checkout" class=" bg-green-500 text-white border hover:bg-orange-400 hover:text-primary py-2 px-4 rounded-full mt-4 w-full text-center block">
+              Proceed to checkout
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Delicacy - Responsive Design</title>
+    <script src="app.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+
+    <style>
+      body {
+        font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+        background-color: #f6f6f6;
+      }
+
+      .Container::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+
+      .Container::-webkit-scrollbar-track {
+        background: #f3f4f6; /* Track color */
+      }
+
+      .Container::-webkit-scrollbar-thumb {
+        background-color: #f97316; /* Orange thumb */
+        border-radius: 4px;
+        border: 2px solid #f3f4f6; /* Padding effect */
+      }
+
+      .btn {
+        padding: 0.5rem 0.75rem; /* py-2 px-3 */
+        font-weight: 600; /* font-semibold */
+        border-radius: 9999px; /* rounded-full */
+        background-color: #22c55e; /* bg-green-500 */
+        color: white; /* text-white */
+        transition: all 0.2s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem; /* space-x-2 equivalent */
+      }
+
+      .btn:hover {
+        background-color: #ff8602; /* hover:bg-[#FF8602] */
+      }
+
+      .btn:active {
+        transform: scale(1.1); /* active:scale-[1.1] */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="Container min-h-screen overflow-y-auto">
+      <div
+        class="navbar w-full px-4 py-4 h-auto md:h-20 bg-white flex flex-col md:flex-row items-center justify-around shadow-2xl shadow-black-500/50"
+      >
+        <div class="logo-part flex items-center gap-2 mb-4 md:mb-0">
+          <i
+            class="ri-shopping-basket-2-fill text-2xl text-[#FF8602] justify-center"
+          ></i>
+          <h2 class="text-xl font-bold">Delicacy</h2>
+        </div>
+        <ul
+          class="links flex flex-wrap justify-center gap-x-4 gap-y-2 md:gap-8 font-semibold text-lg mb-4 md:mb-0"
+        >
+          <li
+            class="px-3 py-1 rounded-full hover:bg-green-500 hover:text-white transition-colors duration-200"
+          >
+            Home
+          </li>
+          <li
+            class="px-3 py-1 rounded-full hover:bg-green-500 hover:text-white transition-colors duration-200"
+          >
+            Categories
+          </li>
+          <li
+            class="px-3 py-1 rounded-full hover:bg-green-500 hover:text-white transition-colors duration-200"
+          >
+            Products
+          </li>
+          <li
+            class="px-3 py-1 rounded-full hover:bg-green-500 hover:text-white transition-colors duration-200"
+          >
+            About
+          </li>
+          <li
+            class="px-3 py-1 rounded-full hover:bg-green-500 hover:text-white transition-colors duration-200"
+          >
+            Customer
+          </li>
+
+          <li
+            class="px-3 py-1  text-2xl font-bold rounded-full  hover:scale-[1.1] transition-colors duration-200 hover:rotate-[10deg] duration-75"
+          >
+            <i class="ri-shopping-cart-fill relative">
+              <span class="cart-count absolute top-[-13px] w-[20px] p-1 h-[20px] flex justify-center items-center rounded-full bg-green-600 text-white font-bold right-3 text-xl text-red-400">1</span>
+            </i>
+          </li>
+        </ul>
+
+        <div
+          class="login-sec flex items-center gap-2 font-semibold justify-center"
+        >
+          <div
+            class="profile w-10 h-10 rounded-full border-2 overflow-hidden flex-shrink-0"
+          >
+            <img
+              src="https://media.istockphoto.com/id/1682296067/photo/happy-studio-portrait-or-professional-man-real-estate-agent-or-asian-businessman-smile-for.jpg?s=612x612&w=0&k=20&c=9zbG2-9fl741fbTWw5fNgcEEe4ll-JegrGlQQ6m54rg="
+              alt="Profile Picture"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <h4 class="hidden sm:block">Faizan E Armaan</h4>
+        </div>
+      </div>
+      <div
+        class="hero-section flex flex-col-reverse md:flex-row justify-evenly items-center w-full gap-4 bg-[#F6F6F6] relative py-10 px-4"
+      >
+        <img
+          src="/left-arrow.png"
+          alt="Left Arrow"
+          class="w-[30px] cursor-pointer hover:scale-[1.1] absolute top-1/2 -translate-y-1/2 left-2 md:left-5 lg:left-20 active:scale-[1.1] z-10"
+        />
+        <div class="first-part space-y-5 text-center md:text-left mt-8 md:mt-0">
+          <h4 class="font-semibold text-green-500">WE ARE DELICACY</h4>
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight">
+            Choose Delicacy <br />the best healthy <br />chicken salad
+          </h2>
+          <button class="btn">
+            Shop now
+            <i
+              class="ri-arrow-right-line px-2 py-2 rounded-full bg-gray-200 text-black"
+            ></i>
+          </button>
+        </div>
+        <div class="second-part">
+          <img
+            src="/p4.png"
+            alt="Chicken Salad"
+            class="w-[300px] sm:w-[450px] md:w-[480px] hover:rotate-[20deg] duration-300 hover:scale-[1.1]"
+          />
+        </div>
+        <img
+          src="/right-arrow.png"
+          alt="Right Arrow"
+          class="w-[30px] absolute top-1/2 -translate-y-1/2 right-2 md:right-5 lg:right-20 hover:scale-[1.1] active:scale-[1.1] z-10"
+        />
+      </div>
+      <div class="categories-sec px-4 py-8 max-w-[1200px] mx-auto">
+        <div
+          class="btn-heading flex flex-col md:flex-row justify-between items-center text-center md:text-left mb-8"
+        >
+          <div class="first-part mb-4 md:mb-0">
+            <h2 class="text-2xl md:text-3xl font-bold">
+              Browse Our Hottest <br />
+              <span class="text-green-500">Categories</span>
+            </h2>
+          </div>
+
+          <div class="second-part">
+            <button class="btn">
+              Shop now
+              <i
+                class="ri-arrow-right-line px-2 py-2 rounded-full bg-gray-200 text-black"
+              ></i>
+            </button>
+          </div>
+        </div>
+        <div class="cards mt-10 flex flex-wrap justify-center gap-6 md:gap-3">
+          <div
+            class="card   w-[100%] sm:w-1/2 md:w-1/3 lg:w-1/5  bg-pink-200 px-2 py-2 space-y-3 flex flex-col items-center justify-center text-center rounded-xl"
+          >
+            <img src="/p1.png" alt="Fruits" class="w-[120px] h-auto" />
+            <div>
+              <h5 class="font-bold text-xl">Fruits</h5>
+              <h6>27 items</h6>
+            </div>
+          </div>
+          <div
+            class="card w-[100%] sm:w-1/2 md:w-1/3 lg:w-1/5  bg-pink-200 px-2 py-2 space-y-3 flex flex-col items-center justify-center text-center rounded-xl"
+          >
+            <img src="/p2.png" alt="Vegetables" class="w-[120px] h-auto" />
+            <div>
+              <h5 class="font-bold text-xl">Vegetables</h5>
+              <h6>21 items</h6>
+            </div>
+          </div>
+          <div
+            class="card w-[100%] sm:w-1/2 md:w-1/3 lg:w-1/5  bg-pink-200 px-2 py-2 space-y-3 flex flex-col items-center justify-center text-center rounded-xl"
+          >
+            <img src="/p3.png" alt="Drinks" class="w-[120px] h-auto" />
+            <div>
+              <h5 class="font-bold text-xl">Drinks</h5>
+              <h6>30 items</h6>
+            </div>
+          </div>
+          <div
+            class="card w-[100%] sm:w-1/2 md:w-1/3 lg:w-1/5 bg-pink-200 px-2 py-2 space-y-3 flex flex-col items-center justify-center text-center rounded-xl"
+          >
+            <img src="/p4.png" alt="Fresh nuts" class="w-[150px] h-auto" />
+            <div>
+              <h5 class="font-bold text-xl">Fresh nuts</h5>
+              <h6>50 items</h6>
+            </div>
+          </div>
+          <div
+            class="card w-[100%] sm:w-1/2 md:w-1/3 lg:w-1/5 bg-pink-200 px-2 py-2 space-y-3 flex flex-col items-center justify-center text-center rounded-xl"
+          >
+            <img src="/p5.png" alt="Dairy products" class="w-[120px] h-auto" />
+            <div>
+              <h5 class="font-bold text-xl">Dairy products</h5>
+              <h6>70 items</h6>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Popular sec starts -->
+      <div class="popular-sec px-4 py-8 mt-10">
+        <div
+          class="btn-heading flex flex-col md:flex-row justify-between items-center text-center md:text-left mb-8 max-w-[1200px] mx-auto"
+        >
+          <div class="first-part mb-4 md:mb-0">
+            <h2 class="text-2xl md:text-3xl font-bold">
+              Most Popular <span class="text-green-500">Products</span>
+            </h2>
+          </div>
+          <div class="second-part">
+            <button class="btn">
+              Shop now
+              <i
+                class="ri-arrow-right-line px-2 py-2 rounded-full bg-gray-200 text-black"
+              ></i>
+            </button>
+          </div>
+        </div>
+        <div class="mt-8 flex justify-center">
+          <div
+            class="grid popular-products-cards grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 w-full max-w-[1200px]"
+          ></div>
+        </div>
+        <div class="show-more-btn text-center mt-10">
+          <button class="btn">Show more</button>
+        </div>
+      </div>
+      <!-- Popular sec ends -->
+
+      <div
+        class="about-us w-full flex flex-col md:flex-row justify-evenly items-center mt-10 md:mt-20 px-4 py-8"
+      >
+        <div class="first-part w-full md:w-[30%] mb-8 md:mb-0 text-center">
+          <img
+            src="/about.png"
+            alt="About Us"
+            class="w-[400px] sm:w-[300px] md:w-[400px] mx-auto hover:rotate-[20deg] duration-300 hover:scale-[1.1]"
+          />
+        </div>
+
+        <div
+          class="second-part w-full md:w-[30%] space-y-3 text-center md:text-left"
+        >
+          <h4 class="text-xl font-bold text-green-500">ABOUT US</h4>
+          <p class="text-sm md:text-base">
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nesciunt
+            voluptatem obcaecati sit laboriosam, <br />
+            reiciendis amet molestiae enim nisi, vero eum quidem alias modi.
+            Accusamus, sapiente unde. Explicabo non facilis reprehenderit
+            temporibus esse quas omnis? <br /><br />Lorem ipsum dolor sit, amet
+            consectetur adipisicing elit. Dolores vitae amet distinctio aliquid
+            tempora numquam earum voluptas quam non animi!
+          </p>
+          <button class="btn w-[50%] flex-shrink-0 flex justify-center items-center">
+            Shop now
+            <i
+              class="ri-arrow-right-line px-2 shrink-0 py-2 rounded-full bg-gray-200 text-black"
+            ></i>
+          </button>
+        </div>
+      </div>
+      <div class="testimonials w-full mt-10 md:mt-[13rem] px-4 py-8">
+        <h1 class="text-3xl md:text-4xl font-bold text-center">
+          Why Customers Love Us?
+        </h1>
+
+        <div
+          class="flex justify-center items-center mt-10 bg-gray-100 px-4 py-8"
+        >
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl w-full"
+          >
+            <div
+              class="bg-white rounded-xl p-6 shadow-md hover:scale-[1.05] border-b-4 border-green-500 duration-300"
+            >
+              <div class="flex flex-col sm:flex-row items-center gap-4 mb-4">
+                <img
+                  src="https://images.unsplash.com/photo-1633332755192-727a05c4013d"
+                  alt="Tania Andrew"
+                  class="h-14 w-14 rounded-full object-cover flex-shrink-0"
+                />
+                <div class="text-center sm:text-left">
+                  <h3 class="text-lg font-semibold text-gray-900">
+                    Tania Andrew
+                  </h3>
+                  <p class="text-sm text-gray-500">Frontend Lead @ Google</p>
+                  <div
+                    class="flex justify-center sm:justify-start text-yellow-500 mt-1"
+                  >
+                    <span>★★★★★</span>
+                  </div>
+                </div>
+              </div>
+              <p class="text-gray-700 text-sm">
+                "I found a solution to all my design needs from Creative Tim. I
+                use them as a freelancer in my hobby projects for fun! And it's
+                really affordable, very humble guys!!!"
+              </p>
+            </div>
+
+            <div
+              class="bg-white rounded-xl p-6 shadow-md border-b-4 border-green-500 hover:scale-[1.05] duration-300"
+            >
+              <div class="flex flex-col sm:flex-row items-center gap-4 mb-4">
+                <img
+                  src="https://randomuser.me/api/portraits/women/44.jpg"
+                  alt="Sarah Jensen"
+                  class="h-14 w-14 rounded-full object-cover flex-shrink-0"
+                />
+                <div class="text-center sm:text-left">
+                  <h3 class="text-lg font-semibold text-gray-900">
+                    Sarah Jensen
+                  </h3>
+                  <p class="text-sm text-gray-500">UI Designer @ Dropbox</p>
+                  <div
+                    class="flex justify-center sm:justify-start text-yellow-500 mt-1"
+                  >
+                    <span>★★★★☆</span>
+                  </div>
+                </div>
+              </div>
+              <p class="text-gray-700 text-sm">
+                "Their components are beautiful and easy to integrate. I saved
+                hours of coding, and the final result looked super polished!"
+              </p>
+            </div>
+
+            <div
+              class="bg-white rounded-xl p-6 shadow-md border-b-4 border-green-500 hover:scale-[1.05] duration-300"
+            >
+              <div class="flex flex-col sm:flex-row items-center gap-4 mb-4">
+                <img
+                  src="https://randomuser.me/api/portraits/men/35.jpg"
+                  alt="David Lee"
+                  class="h-14 w-14 rounded-full object-cover flex-shrink-0"
+                />
+                <div class="text-center sm:text-left">
+                  <h3 class="text-lg font-semibold text-gray-900">David Lee</h3>
+                  <p class="text-sm text-gray-500">Full Stack Dev @ Shopify</p>
+                  <div
+                    class="flex justify-center sm:justify-start text-yellow-500 mt-1"
+                  >
+                    <span>★★★★★</span>
+                  </div>
+                </div>
+              </div>
+              <p class="text-gray-700 text-sm">
+                "These UI kits are legit. Fast, lightweight, and
+                well-documented. Helped me meet deadlines multiple times."
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer max-w-[1200px] m-auto py-10 px-4 lg:mt-20">
+        <footer
+          class="bg-orange-200 rounded-xl max-w-[1200px] text-gray-700 py-10 px-6"
+        >
+          <div
+            class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
+          >
+            <div class="text-center md:text-left">
+              <h2
+                class="text-xl font-semibold text-orange-500 flex items-center justify-center md:justify-start gap-1 mb-2"
+              >
+                <svg
+                  class="w-5 h-5 text-orange-500"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path
+                    d="M10 2a1 1 0 01.894.553l2.382 4.764 5.264.764a1 1 0 01.554 1.705l-3.806 3.709.898 5.236a1 1 0 01-1.451 1.054L10 17.347l-4.735 2.49a1 1 0 01-1.451-1.054l.898-5.236L.906 9.786a1 1 0 01.554-1.705l5.264-.764L9.106 2.553A1 1 0 0110 2z"
+                  />
+                </svg>
+                Delicacy
+              </h2>
+              <p class="mt-2 text-sm">
+                GymVast, 50th Street, 4th Floor, NYC 10022
+              </p>
+              <div
+                class="flex gap-3 mt-4 text-green-600 justify-center md:justify-start"
+              >
+                <a href="#"><i class="fab fa-facebook-square text-xl"></i></a>
+                <a href="#"><i class="fab fa-twitter-square text-xl"></i></a>
+                <a href="#"><i class="fab fa-instagram text-xl"></i></a>
+                <a href="#"><i class="fab fa-youtube text-xl"></i></a>
+              </div>
+            </div>
+
+            <div class="text-center md:text-left">
+              <h3 class="text-lg font-semibold mb-2">Categories</h3>
+              <ul class="space-y-1 text-sm">
+                <li>
+                  <a href="#" class="hover:text-orange-500"
+                    >Fruits & Vegetables</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:text-orange-500">Dairy Products</a>
+                </li>
+                <li>
+                  <a href="#" class="hover:text-orange-500">Package Food</a>
+                </li>
+                <li><a href="#" class="hover:text-orange-500">Beverage</a></li>
+              </ul>
+            </div>
+
+            <div class="text-center md:text-left">
+              <h3 class="text-lg font-semibold mb-2">Useful Links</h3>
+              <ul class="space-y-1 text-sm">
+                <li>
+                  <a href="#" class="hover:text-orange-500">Payment & tax</a>
+                </li>
+                <li>
+                  <a href="#" class="hover:text-orange-500">Terms of Use</a>
+                </li>
+                <li>
+                  <a href="#" class="hover:text-orange-500">My Account</a>
+                </li>
+                <li>
+                  <a href="#" class="hover:text-orange-500">Return Policy</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="text-center md:text-left">
+              <h3 class="text-lg font-semibold mb-2">Newsletter</h3>
+              <p class="text-sm mb-3">Get 10% Discount with Email Newsletter</p>
+              <div
+                class="flex items-center border-b border-gray-400 py-1 max-w-[250px] mx-auto md:mx-0"
+              >
+                <i class="fas fa-check text-green-500 mr-2"></i>
+                <input
+                  type="email"
+                  placeholder="carpool@gmail.com"
+                  value="carpool@gmail.com"
+                  class="bg-transparent focus:outline-none text-sm w-full"
+                />
+                <button class="text-orange-500 hover:text-orange-700">
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                    <path
+                      d="M10.293 15.707a1 1 0 010-1.414L13.586 11H4a1 1 0 110-2h9.586l-3.293-3.293a1 1 0 111.414-1.414l5 5a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0z"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
